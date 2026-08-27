@@ -1,4 +1,6 @@
 """Evaluation harness: run pipeline against gold set, score with Ragas, report with uncertainty."""
+from __future__ import annotations
+
 import json
 import math
 import statistics

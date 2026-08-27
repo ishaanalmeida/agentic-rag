@@ -1,4 +1,6 @@
 """Load, chunk, embed, and store documents in ChromaDB."""
+from __future__ import annotations
+
 from pathlib import Path
 
 from langchain_community.document_loaders import DirectoryLoader, TextLoader

@@ -1,4 +1,6 @@
 """Generate answers from retrieved context using Claude."""
+from __future__ import annotations
+
 from langchain_anthropic import ChatAnthropic
 from langchain_core.documents import Document
 from langchain_core.prompts import ChatPromptTemplate

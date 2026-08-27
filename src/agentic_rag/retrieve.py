@@ -1,4 +1,6 @@
 """Retrieval: vector similarity search and BM25 keyword search."""
+from __future__ import annotations
+
 from langchain_core.documents import Document
 from rank_bm25 import BM25Okapi
 
