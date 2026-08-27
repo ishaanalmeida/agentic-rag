@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created": "2026-08-27",
+    "corpus": "HPU-500 Hydraulic Power Unit Technical Documentation",
+    "total_questions": 45,
+    "type_distribution": {
+      "factual": 15,
+      "multi_doc": 8,
+      "troubleshooting": 8,
+      "procedural": 5,
+      "unanswerable": 4,
+      "ambiguous": 5
+    }
+  },
+  "questions": [
+    {
+      "id": "F01",
+      "question": "What is the maximum rated operating pressure of the HPU-500?",
+      "reference_answer": "The maximum rated operating pressure of the HPU-500 is 500 bar.",
+      "source_document": "01_system_overview.md",
+      "source_passage": "Maximum operating pressure | 500 bar",
+      "question_type": "factual"
+    },
+    {
+      "id": "F02",
+      "question": "What is the reservoir capacity of the HPU-500?",
+      "reference_answer": "The reservoir capacity is 250 litres.",
+      "source_document": "01_system_overview.md",
+      "source_passage": "Reservoir capacity | 250 litres",
+      "question_type": "factual"
+    },
+    {
+      "id": "F03",
+      "question": "Which hydraulic oil brands are approved for use in the HPU-500?",
+      "reference_answer": "The approved oils are Mobil DTE 25 and Shell Tellus S2 V 46, or equivalents meeting DIN 51524-2 HLP.",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "Approved oils | Mobil DTE 25, Shell Tellus S2 V 46",
+      "question_type": "factual"
+    },
+    {
+      "id": "F04",
+      "question": "What is the rated power of the main drive motor?",
+      "reference_answer": "The main drive motor is rated at 37 kW.",
+      "source_document": "07_electrical_system.md",
+      "source_passage": "Power | 37 kW",
+      "question_type": "factual"
+    },
+    {
+      "id": "F05",
+      "question": "At what pressure is the system relief valve set?",
+      "reference_answer": "The pressure relief valve is set at 520 bar, which is 20 bar above the maximum operating pressure of 500 bar.",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "The main pressure relief valve is a direct-acting poppet type set at 520 bar (20 bar above the maximum operating pressure).",
+      "question_type": "factual"
+    },
+    {
+      "id": "F06",
+      "question": "What is the correct nitrogen pre-charge pressure for the accumulator?",
+      "reference_answer": "The correct nitrogen pre-charge pressure is 35 bar (± 2 bar).",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "Pre-charge pressure | 35 bar (± 2 bar)",
+      "question_type": "factual"
+    },
+    {
+      "id": "F07",
+      "question": "What model of PLC is used in the HPU-500 control system?",
+      "reference_answer": "The HPU-500 uses a Siemens S7-1200, CPU 1214C DC/DC/DC.",
+      "source_document": "07_electrical_system.md",
+      "source_passage": "Model | S7-1200, CPU 1214C DC/DC/DC",
+      "question_type": "factual"
+    },
+    {
+      "id": "F08",
+      "question": "What is the noise level of the HPU-500 at 1 metre distance?",
+      "reference_answer": "The noise level is 72 dB(A) at 1 metre.",
+      "source_document": "01_system_overview.md",
+      "source_passage": "Noise level at 1 m | 72 dB(A)",
+      "question_type": "factual"
+    },
+    {
+      "id": "F09",
+      "question": "How often should the hydraulic oil be changed?",
+      "reference_answer": "The oil should be changed every 4,000 operating hours or annually, whichever comes first.",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "Replace the oil every 4,000 operating hours or annually, whichever comes first.",
+      "question_type": "factual"
+    },
+    {
+      "id": "F10",
+      "question": "What is the minimum foundation thickness required for installing the HPU-500?",
+      "reference_answer": "The minimum foundation thickness is 200 mm of reinforced concrete.",
+      "source_document": "02_installation.md",
+      "source_passage": "Minimum thickness: 200 mm reinforced concrete",
+      "question_type": "factual"
+    },
+    {
+      "id": "F11",
+      "question": "What is the displacement of the main hydraulic pump?",
+      "reference_answer": "The pump displacement is 45 cc/rev.",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "Displacement | 45 cc/rev",
+      "question_type": "factual"
+    },
+    {
+      "id": "F12",
+      "question": "What is the target oil cleanliness class for the HPU-500?",
+      "reference_answer": "The target oil cleanliness is ISO 4406 code 18/16/13.",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "Target oil cleanliness: ISO 4406:1999 code 18/16/13.",
+      "question_type": "factual"
+    },
+    {
+      "id": "F13",
+      "question": "What is the full-load current of the main motor?",
+      "reference_answer": "The full-load current (FLC) of the main motor is 72 A.",
+      "source_document": "07_electrical_system.md",
+      "source_passage": "Full-load current (FLC) | 72 A",
+      "question_type": "factual"
+    },
+    {
+      "id": "F14",
+      "question": "What is the part number for the return-line filter element?",
+      "reference_answer": "The return-line filter element part number is HF-2240.",
+      "source_document": "06_hydraulic_system.md",
+      "source_passage": "Return line | Cellulose/glass-fibre element | 10 µm | HF-2240",
+      "question_type": "factual"
+    },
+    {
+      "id": "F15",
+      "question": "What is the weight of the HPU-500 when filled with oil?",
+      "reference_answer": "The HPU-500 weighs 700 kg when filled with oil.",
+      "source_document": "01_system_overview.md",
+      "source_passage": "Filled weight (with oil) | 700 kg",
+      "question_type": "factual"
+    },
+    {
+      "id": "M01",
+      "question": "What specific oil brand and grade should be used when performing the annual oil change?",
+      "reference_answer": "The annual oil change requires ISO VG 46 hydraulic oil. Approved brands are Mobil DTE 25 or Shell Tellus S2 V 46 (or equivalents meeting DIN 51524-2 HLP). The total volume needed is 250 litres.",
+      "source_document": "04_scheduled_maintenance.md + 06_hydraulic_system.md",
+      "source_passage": "Refill with 250 litres of fresh ISO VG 46 hydraulic oil (approved brands: Mobil DTE 25, Shell Tellus S2 V 46)",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M02",
+      "question": "When fault code E-103 occurs, what specific electrical component should be checked and what is its power rating?",
+      "reference_answer": "When E-103 (over-temperature) occurs, the cooler fan motor should be checked. It is a 2.2 kW, 400 V single-phase motor. Also check fuse F3 in the control cabinet.",
+      "source_document": "05_troubleshooting.md + 06_hydraulic_system.md",
+      "source_passage": "Check the cooler fan is running / Fan motor | 2.2 kW, 400 V, single-phase",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M03",
+      "question": "What safety precautions must be completed before replacing the quarterly return-line filter element?",
+      "reference_answer": "Before replacing the filter element (P/N HF-2240), the full LOTO procedure must be completed: announce, stop the system, isolate with personal padlock, depressurise (bleed valve and accumulator), verify 0 bar on all gauges, and attach a LOTO tag. Required PPE includes safety glasses, steel-toe boots, and hydraulic-rated gloves.",
+      "source_document": "04_scheduled_maintenance.md + 08_safety.md",
+      "source_passage": "Before beginning any maintenance task ... complete the Lockout/Tagout (LOTO) procedure / Follow all six steps in order",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M04",
+      "question": "What maintenance tasks require the system to be locked out, and how many steps does the lockout procedure have?",
+      "reference_answer": "All maintenance tasks that require access to hydraulic components, rotating parts, or the inside of the electrical cabinet require LOTO. Daily visual checks (oil level, leak inspection, gauge reading) may be performed without LOTO from outside the guarded area. The LOTO procedure has 6 steps: announce, stop, isolate, depressurise, verify, and tag.",
+      "source_document": "04_scheduled_maintenance.md + 08_safety.md",
+      "source_passage": "Daily visual checks may be performed while the unit is running / Follow all six steps in order",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M05",
+      "question": "If the motor overload relay trips (E-301), what is the motor's nameplate full-load current and at what multiple of that is the overload relay set?",
+      "reference_answer": "The motor's nameplate full-load current is 72 A. The thermal overload relay is set at 1.05 × FLC, which is 75.6 A.",
+      "source_document": "05_troubleshooting.md + 07_electrical_system.md",
+      "source_passage": "Compare with the nameplate FLC of 72 A / set at 1.05 × FLC (75.6 A)",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M06",
+      "question": "During the startup procedure, what pressure is used for warm-up and what is the maximum temperature before an alarm is triggered?",
+      "reference_answer": "The startup warm-up runs at 50 bar for 10 minutes. The maximum oil temperature before the over-temperature alarm (E-103) is triggered is 65°C.",
+      "source_document": "03_operation.md + 05_troubleshooting.md",
+      "source_passage": "The system automatically runs at 50 bar for 10 minutes / Oil temperature measured by the PT100 sensor has exceeded 65 °C",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M07",
+      "question": "How often should the accumulator pre-charge be checked, and what fault code is generated if it falls too low?",
+      "reference_answer": "The accumulator pre-charge should be checked weekly (35 bar ± 2 bar). If the pre-charge falls below 30 bar, fault code E-202 (Accumulator fault) is generated.",
+      "source_document": "04_scheduled_maintenance.md + 05_troubleshooting.md",
+      "source_passage": "Check the nitrogen pre-charge pressure ... correct pre-charge is 35 bar / E-202 — Accumulator Fault: pre-charge pressure has fallen below 30 bar",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "M08",
+      "question": "What PPE is required when performing maintenance on the HPU-500, and what additional PPE is needed for electrical work?",
+      "reference_answer": "Standard PPE required: safety glasses (EN 166), steel-toe boots (EN ISO 20345 S3), and hydraulic-rated oil-resistant gloves (EN 388). For live electrical work, additionally: insulated gloves rated for 1 kV (EN 60903) and an arc-flash face shield if required by the site arc-flash risk assessment.",
+      "source_document": "08_safety.md",
+      "source_passage": "Safety glasses | Side-shield type, EN 166 / When working on live electrical circuits ... insulated gloves rated for 1 kV",
+      "question_type": "multi_doc"
+    },
+    {
+      "id": "T01",
+      "question": "What should be checked when fault code E-101 appears?",
+      "reference_answer": "When E-101 (over-pressure) appears: (1) Check the relief valve setting — it must be set to 520 bar, (2) inspect the proportional valve (Moog D633 series) for contamination or spool sticking, (3) verify all manual isolation valves in the circuit are open.",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Check the relief valve setting. It must be set to 520 bar ... Inspect the proportional valve (Moog D633 series) for contamination or spool sticking",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T02",
+      "question": "The oil level sight glass shows the oil is below the minimum mark. What are the possible causes?",
+      "reference_answer": "Possible causes of low oil level (E-102): external leak at a hose, fitting, or cylinder seal; cylinder rod seal failure causing oil to accumulate inside the cylinder barrel; or reservoir drain valve not fully closed.",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "External leak at a hose, fitting, or cylinder seal / Cylinder rod seal failure / Reservoir drain valve not fully closed",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T03",
+      "question": "What does fault code E-201 indicate and what is the corrective action?",
+      "reference_answer": "E-201 indicates filter bypass — the differential pressure across the return-line filter has exceeded 3.5 bar, meaning the filter element is saturated. The corrective action is to replace the filter element immediately (part number HF-2240) and reset the filter indicator on the HMI.",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Differential pressure across the return-line filter has exceeded 3.5 bar ... Replace the return-line filter element (part number HF-2240) immediately",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T04",
+      "question": "The motor is running but the system is not building pressure. What fault code corresponds to this and what should be checked?",
+      "reference_answer": "This corresponds to fault code E-104 (Pump failure), triggered when the motor is running but system pressure does not rise above 20 bar within 30 seconds. Check: (1) the coupling between motor and pump, (2) the pump shaft key, (3) the suction strainer for blockage, (4) possible internal pump failure.",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Motor is running but system pressure does not rise above 20 bar within 30 seconds of starting",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T05",
+      "question": "Warning code W-101 has appeared. How urgent is this and what should be done?",
+      "reference_answer": "W-101 (Oil aging warning) is informational severity — the system continues to operate. Action: take an oil sample and send for laboratory analysis (particle count, water content, viscosity, acid number). If results confirm degradation, schedule an oil change. If results are acceptable, reset the oil age counter on the HMI.",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Take an oil sample and send for laboratory analysis (particle count, water content, viscosity, acid number)",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T06",
+      "question": "Fault code E-302 has occurred. What are the possible causes?",
+      "reference_answer": "E-302 (Phase failure) indicates the phase-monitoring relay has detected a missing phase, phase reversal, or voltage asymmetry greater than 5%. Possible causes: loss of incoming three-phase supply, pitted or welded main contactor contacts, blown fuse in the incoming supply, or incorrect phase rotation.",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Phase-monitoring relay has detected a missing phase, phase reversal, or voltage asymmetry greater than 5 %",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T07",
+      "question": "The oil temperature has exceeded 65°C. What fault code is triggered and what should be inspected?",
+      "reference_answer": "Fault code E-103 (Over-temperature) is triggered when oil temperature exceeds 65°C. Inspect: (1) cooler fan is running (check fuse F3 and wiring), (2) oil cooler core for blockage, (3) ambient temperature is within rated range, (4) correct oil grade (ISO VG 46).",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Oil temperature measured by the PT100 sensor has exceeded 65 °C",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "T08",
+      "question": "The accumulator pre-charge is reading 28 bar. What fault will this trigger and what action is needed?",
+      "reference_answer": "A pre-charge of 28 bar is below the 30 bar threshold, which triggers fault code E-202 (Accumulator fault). Action: isolate the accumulator, discharge residual hydraulic pressure, check nitrogen pre-charge with a charging kit (correct value is 35 bar). If pre-charge cannot be held or oil is found on the gas side, the bladder has ruptured and must be replaced (P/N BL-20L-N2).",
+      "source_document": "05_troubleshooting.md",
+      "source_passage": "Accumulator pre-charge pressure has fallen below 30 bar / Replace the bladder (part number BL-20L-N2)",
+      "question_type": "troubleshooting"
+    },
+    {
+      "id": "P01",
+      "question": "What are the steps in the startup sequence for the HPU-500?",
+      "reference_answer": "Startup sequence: (1) Pre-start checks — verify oil level between MIN and MAX on sight glass, confirm no fault codes, check guards are in place. (2) Start the motor — press green start button (star-delta switch after 3 seconds, or soft-start ramp over 8 seconds). (3) Low-pressure warm-up — system automatically runs at 50 bar for 10 minutes. (4) Ramp to operating pressure — system ramps to selected pressure over approximately 30 seconds. (5) Verify — confirm actual pressure matches set point, check oil temperature rising steadily (normal: 35–55°C).",
+      "source_document": "03_operation.md",
+      "source_passage": "Follow this sequence every time the unit is started",
+      "question_type": "procedural"
+    },
+    {
+      "id": "P02",
+      "question": "Describe the lockout/tagout (LOTO) procedure for the HPU-500.",
+      "reference_answer": "The LOTO procedure has 6 steps: (1) Announce — inform all affected personnel. (2) Stop — shut down using normal shutdown procedure. (3) Isolate — turn main isolator to OFF, apply personal padlock. (4) Depressurise — open manual bleed valve on manifold to vent pressure to reservoir, open accumulator isolation and bleed valves, monitor gauge until 0 bar. (5) Verify — attempt to start motor (must not start), check pressure gauge reads 0 bar, check accumulator gauge reads 0 bar. (6) Tag — attach LOTO tag with name, date, time, and reason.",
+      "source_document": "08_safety.md",
+      "source_passage": "Follow all six steps in order. Do not take shortcuts.",
+      "question_type": "procedural"
+    },
+    {
+      "id": "P03",
+      "question": "What is the commissioning procedure for a newly installed HPU-500?",
+      "reference_answer": "Commissioning procedure (8 steps): (1) Verify installation — foundation bolts torqued to 120 Nm, clearances met, electrical connections complete. (2) Fill reservoir — 250 litres of ISO VG 46 oil. (3) Bleed the pump — open case-drain bleed screw, fill pump case until air-free oil flows. (4) Check phase rotation — bump-start motor, verify rotation matches pump housing arrow. (5) Low-pressure test — run at 50 bar for 10 minutes, monitor for leaks. (6) Pressure test — gradually increase to 500 bar, hold 5 minutes. (7) Leak check — visual inspection of every connection under full pressure. (8) Functional test — cycle all actuators through full stroke.",
+      "source_document": "02_installation.md",
+      "source_passage": "Follow these eight steps in order. Do not skip steps.",
+      "question_type": "procedural"
+    },
+    {
+      "id": "P04",
+      "question": "List the daily maintenance checks required for the HPU-500.",
+      "reference_answer": "Daily checks (performed at start of each shift, unit running): (1) Oil level — verify between MIN and MAX on sight glass. (2) Leak inspection — walk around unit, check for oil on floor, drips at fittings, wet patches on cylinder rods. (3) Pressure gauge — compare analogue gauge with HMI value (discrepancy > 10 bar = log maintenance request). (4) Temperature — check HMI oil temperature is 35–55°C. (5) Noise and vibration — listen for unusual sounds.",
+      "source_document": "04_scheduled_maintenance.md",
+      "source_passage": "Perform these checks at the start of each shift",
+      "question_type": "procedural"
+    },
+    {
+      "id": "P05",
+      "question": "What happens when the emergency stop button is pressed?",
+      "reference_answer": "Pressing the emergency stop immediately: de-energises the motor contactor (motor stops), opens the safety dump valve to vent accumulator pressure to the reservoir through the accumulator safety block, activates the fault beacon (flashing red), and logs event code E-999 with timestamp. It is a Category 1 stop per ISO 13850. Residual pressure bleeds to below 5 bar within 8 seconds.",
+      "source_document": "03_operation.md",
+      "source_passage": "Pressing the red emergency-stop mushroom button immediately: De-energises the motor contactor",
+      "question_type": "procedural"
+    },
+    {
+      "id": "U01",
+      "question": "What is the warranty period for the HPU-500?",
+      "reference_answer": "This information is not available in the documentation. The technical documentation covers specifications, installation, operation, maintenance, troubleshooting, and safety, but does not include warranty terms.",
+      "source_document": "none",
+      "source_passage": "",
+      "question_type": "unanswerable"
+    },
+    {
+      "id": "U02",
+      "question": "What is the price of a replacement Rexroth A10VSO pump for the HPU-500?",
+      "reference_answer": "Pricing information is not available in the technical documentation. Contact HydroFlow or an authorised Rexroth distributor for pricing.",
+      "source_document": "none",
+      "source_passage": "",
+      "question_type": "unanswerable"
+    },
+    {
+      "id": "U03",
+      "question": "Can the HPU-500 be used with biodegradable hydraulic fluid (HETG or HEES type)?",
+      "reference_answer": "The documentation does not address biodegradable hydraulic fluids. It specifies only mineral-based ISO VG 46 oil conforming to DIN 51524-2 HLP type. Use of alternative fluid types is not covered.",
+      "source_document": "none",
+      "source_passage": "",
+      "question_type": "unanswerable"
+    },
+    {
+      "id": "U04",
+      "question": "What is the typical lead time for ordering spare parts from HydroFlow?",
+      "reference_answer": "Spare part lead times are not provided in the technical documentation. Contact HydroFlow service for availability and lead times.",
+      "source_document": "none",
+      "source_passage": "",
+      "question_type": "unanswerable"
+    },
+    {
+      "id": "A01",
+      "question": "Is the HPU-500 suitable for outdoor installation?",
+      "reference_answer": "The documentation does not provide a definitive answer. The IP65-rated enclosure provides protection against water jets and dust, suggesting some outdoor capability. However, the standard model is rated only to 50°C ambient (the high-temperature variant to 70°C), and there is no explicit outdoor rating or mention of UV protection, corrosion protection for outdoor use, or rain canopy requirements. The installation guide does not address outdoor-specific considerations.",
+      "source_document": "01_system_overview.md + 07_electrical_system.md",
+      "source_passage": "Operating ambient temperature range: −10 °C to 50 °C / Protection rating | IP65",
+      "question_type": "ambiguous"
+    },
+    {
+      "id": "A02",
+      "question": "How often should the hydraulic oil be tested?",
+      "reference_answer": "The answer depends on interpretation. The scheduled maintenance specifies monthly oil sample analysis (particle count, water content, viscosity). However, oil testing is also triggered by warning code W-101 (oil aging warning), which can occur at any time based on cumulative operating stress. Additionally, an oil sample should be taken after filter bypass events (E-201). So the minimum is monthly, but condition-based triggers may require more frequent testing.",
+      "source_document": "04_scheduled_maintenance.md + 05_troubleshooting.md",
+      "source_passage": "Oil sample: Draw a sample from the sampling port ... Send to an accredited laboratory",
+      "question_type": "ambiguous"
+    },
+    {
+      "id": "A03",
+      "question": "Is hearing protection required when working near the HPU-500?",
+      "reference_answer": "The unit produces 72 dB(A) at 1 metre, which is below the 80 dB(A) mandatory threshold. Hearing protection is 'recommended for personnel stationed within 3 m of the unit for extended periods' but is 'mandatory above 80 dB(A) per local regulations.' So it is recommended but not strictly required by the documentation at the unit's rated noise level — though local regulations and combined noise from other equipment could make it mandatory.",
+      "source_document": "08_safety.md",
+      "source_passage": "Hearing protection is recommended for personnel stationed within 3 m of the unit for extended periods. Hearing protection is mandatory above 80 dB(A)",
+      "question_type": "ambiguous"
+    },
+    {
+      "id": "A04",
+      "question": "What size spill containment is needed for the HPU-500?",
+      "reference_answer": "The documentation specifies secondary containment capable of holding 110% of the reservoir volume, which is a minimum of 275 litres. However, 'size' could refer to volumetric capacity (275 litres minimum) or physical dimensions (the containment must also support 700 kg filled weight). Acceptable types include steel or polyethylene bund trays, concrete bunds with sealed joints, or prefabricated spill pallets. The exact physical dimensions are not specified and depend on the containment type chosen.",
+      "source_document": "08_safety.md",
+      "source_passage": "Install secondary containment around the HPU-500 capable of holding 110 % of the reservoir volume: a minimum of 275 litres",
+      "question_type": "ambiguous"
+    },
+    {
+      "id": "A05",
+      "question": "Can maintenance be performed while the HPU-500 is running?",
+      "reference_answer": "It depends on the maintenance task. Daily visual checks (oil level, leak inspection, pressure gauge reading, temperature, noise/vibration) may be performed while the unit is running from outside the guarded area without LOTO. However, all other maintenance tasks — weekly, monthly, quarterly, and annual checks — require the unit to be stopped and locked out (LOTO). The documentation states: 'All maintenance tasks that require access to hydraulic components, rotating parts, or the inside of the electrical cabinet require LOTO.'",
+      "source_document": "04_scheduled_maintenance.md + 08_safety.md",
+      "source_passage": "Daily visual checks may be performed while the unit is running / All maintenance tasks that require access to hydraulic components ... require LOTO",
+      "question_type": "ambiguous"
+    }
+  ]
+}
