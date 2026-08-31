@@ -1,0 +1,10 @@
+.venv/
+.env
+data/chroma/
+data/results/
+__pycache__/
+*.pyc
+*.egg-info/
+.git/
+.vscode/
+.pytest_cache/
