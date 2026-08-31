@@ -4,11 +4,25 @@ from __future__ import annotations
 from pathlib import Path
 
 from langchain_community.document_loaders import DirectoryLoader, TextLoader
+from langchain_core.embeddings import Embeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
 
 from .config import settings
+
+
+class LocalEmbeddings(Embeddings):
+    """Wraps ChromaDB's built-in ONNX MiniLM-L6-v2 model — no API key needed."""
+
+    def __init__(self):
+        from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
+        self._ef = ONNXMiniLM_L6_V2()
+
+    def embed_documents(self, texts: list[str]) -> list[list[float]]:
+        return [e.tolist() for e in self._ef(texts)]
+
+    def embed_query(self, text: str) -> list[float]:
+        return self.embed_documents([text])[0]
 
 
 def load_documents(corpus_dir: str | None = None) -> list:
@@ -30,10 +44,7 @@ def chunk_documents(docs, chunk_size: int | None = None, chunk_overlap: int | No
 
 
 def get_embeddings():
-    return OpenAIEmbeddings(
-        model=settings.embedding_model,
-        openai_api_key=settings.openai_api_key,
-    )
+    return LocalEmbeddings()
 
 
 def build_vector_store(chunks=None, persist_dir: str | None = None):

@@ -82,7 +82,7 @@ def run_pipeline(
 
 def score_with_ragas(results: list[PipelineResult]) -> list[dict]:
     """Score each result using Ragas metrics. Returns per-question score dicts."""
-    from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+    from langchain_openai import ChatOpenAI
     from ragas import evaluate
     from ragas.dataset_schema import EvaluationDataset, SingleTurnSample
     from ragas.embeddings import LangchainEmbeddingsWrapper
@@ -93,6 +93,9 @@ def score_with_ragas(results: list[PipelineResult]) -> list[dict]:
         ContextRecall,
         Faithfulness,
     )
+    from ragas.run_config import RunConfig
+
+    from .ingest import LocalEmbeddings
 
     samples = [
         SingleTurnSample(
@@ -105,11 +108,16 @@ def score_with_ragas(results: list[PipelineResult]) -> list[dict]:
     ]
     dataset = EvaluationDataset(samples=samples)
 
-    eval_llm = LangchainLLMWrapper(ChatOpenAI(model=settings.eval_model))
-    eval_emb = LangchainEmbeddingsWrapper(
-        OpenAIEmbeddings(model=settings.embedding_model)
-    )
+    from langchain_anthropic import ChatAnthropic
 
+    eval_llm = LangchainLLMWrapper(ChatAnthropic(
+        model=settings.eval_model,
+        api_key=settings.anthropic_api_key,
+    ))
+    eval_emb = LangchainEmbeddingsWrapper(LocalEmbeddings())
+
+    # ponytail: max_workers=4, Anthropic handles concurrency well
+    run_config = RunConfig(max_workers=4, timeout=120, max_retries=5)
     score_result = evaluate(
         dataset=dataset,
         metrics=[
@@ -118,6 +126,7 @@ def score_with_ragas(results: list[PipelineResult]) -> list[dict]:
             Faithfulness(llm=eval_llm),
             AnswerCorrectness(llm=eval_llm, embeddings=eval_emb),
         ],
+        run_config=run_config,
     )
     return score_result.to_pandas().to_dict("records")
 
@@ -134,7 +143,7 @@ def compute_statistics(
     for metric in metric_names:
         values = [
             s[metric] for s in per_question_scores
-            if s.get(metric) is not None
+            if s.get(metric) is not None and not math.isnan(s[metric])
         ]
         if not values:
             continue
@@ -147,7 +156,7 @@ def compute_statistics(
         by_type: dict[str, list[float]] = {}
         for score, result in zip(per_question_scores, results):
             val = score.get(metric)
-            if val is not None:
+            if val is not None and not math.isnan(val):
                 by_type.setdefault(result.question_type, []).append(val)
 
         stats[metric] = {
@@ -315,8 +324,14 @@ if __name__ == "__main__":
 
     if pipelines in ("agent", "all"):
         from .agent import agent_answer
-        # Agent wraps its own retrieval + generation
-        noop_retrieve = lambda q: []  # noqa: E731
-        agent_gen = lambda q, _docs: agent_answer(q)  # noqa: E731
-        run_evaluation("agent", noop_retrieve, agent_gen, gold,
+
+        def agent_retrieve(q):
+            return []  # mutable list — agent_gen populates it
+
+        def agent_gen(q, docs):
+            answer, contexts = agent_answer(q, return_contexts=True)
+            docs.extend([Document(page_content=c) for c in contexts])
+            return answer
+
+        run_evaluation("agent", agent_retrieve, agent_gen, gold,
                        config={"retrieval": "agent_managed", "framework": "langgraph"})

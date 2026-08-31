@@ -4,8 +4,8 @@ version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
     "langchain-core>=0.3",
-    "langchain-anthropic>=0.3",
-    "langchain-openai>=0.3",
+    "langchain-openai>=0.3",       # ChatOpenAI, also used against Groq's OpenAI-compatible API
+    "langchain-anthropic>=0.3",    # only for the optional premium run (see CLAUDE.md)
     "langchain-community>=0.3,<0.4",
     "langchain-text-splitters>=0.3",
     "langchain-chroma>=0.2",

@@ -1,9 +1,9 @@
 """Generate answers from retrieved context using Claude."""
 from __future__ import annotations
 
-from langchain_anthropic import ChatAnthropic
 from langchain_core.documents import Document
 from langchain_core.prompts import ChatPromptTemplate
+from langchain_openai import ChatOpenAI
 
 from .config import settings
 
@@ -19,9 +19,9 @@ ANSWER_PROMPT = ChatPromptTemplate.from_messages([
 
 
 def get_llm():
-    return ChatAnthropic(
+    return ChatOpenAI(
         model=settings.generation_model,
-        anthropic_api_key=settings.anthropic_api_key,
+        api_key=settings.openai_api_key,
         max_tokens=1024,
     )
 

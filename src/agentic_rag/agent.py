@@ -1,8 +1,8 @@
 """LangGraph agent with multi-step retrieval and structured fault-code lookup."""
-from langchain_anthropic import ChatAnthropic
 from langchain_core.documents import Document
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_core.tools import tool
+from langchain_openai import ChatOpenAI
 from langgraph.prebuilt import create_react_agent
 
 from .config import settings
@@ -108,9 +108,9 @@ SYSTEM_PROMPT = (
 
 
 def create_rag_agent():
-    llm = ChatAnthropic(
+    llm = ChatOpenAI(
         model=settings.generation_model,
-        anthropic_api_key=settings.anthropic_api_key,
+        api_key=settings.openai_api_key,
         max_tokens=2048,
     )
     return create_react_agent(
@@ -119,7 +119,7 @@ def create_rag_agent():
     )
 
 
-def agent_answer(question: str, agent=None) -> str:
+def agent_answer(question: str, agent=None, return_contexts: bool = False):
     if agent is None:
         agent = create_rag_agent()
     result = agent.invoke(
@@ -130,7 +130,12 @@ def agent_answer(question: str, agent=None) -> str:
         # ponytail: 12 recursion steps = 6 tool round-trips, raise if agent loops need more
         config={"recursion_limit": 12},
     )
-    return result["messages"][-1].content
+    answer = result["messages"][-1].content
+    if not return_contexts:
+        return answer
+    from langchain_core.messages import ToolMessage
+    contexts = [m.content for m in result["messages"] if isinstance(m, ToolMessage)]
+    return answer, contexts
 
 
 if __name__ == "__main__":
