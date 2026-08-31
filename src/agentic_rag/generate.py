@@ -1,4 +1,4 @@
-"""Generate answers from retrieved context using Claude."""
+"""Generate answers from retrieved context."""
 from __future__ import annotations
 
 from langchain_core.documents import Document

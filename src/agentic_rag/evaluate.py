@@ -82,7 +82,6 @@ def run_pipeline(
 
 def score_with_ragas(results: list[PipelineResult]) -> list[dict]:
     """Score each result using Ragas metrics. Returns per-question score dicts."""
-    from langchain_openai import ChatOpenAI
     from ragas import evaluate
     from ragas.dataset_schema import EvaluationDataset, SingleTurnSample
     from ragas.embeddings import LangchainEmbeddingsWrapper
